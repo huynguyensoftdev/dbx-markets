@@ -1,6 +1,6 @@
 {
   "framework": "nextjs",
-  "buildCommand": "npx next build",
+  "buildCommand": "NEXT_DISABLE_TURBOPACK=1 npx next build",
   "outputDirectory": ".next",
   "installCommand": "npm install"
 }
