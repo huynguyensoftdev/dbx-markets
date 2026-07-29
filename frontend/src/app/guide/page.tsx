@@ -140,8 +140,9 @@ export default function GuidePage() {
           <p>1. Run <code className="px-1.5 py-0.5 rounded bg-muted text-xs">make anvil</code> then <code className="px-1.5 py-0.5 rounded bg-muted text-xs">make deploy-anvil</code> in the project root.</p>
           <p>2. Import deployer private key to MetaMask: <code className="px-1.5 py-0.5 rounded bg-muted text-xs">0xac0974bec39a17e36ba4a6b4d238ff944bacb478cbed5efcae784d7bf4f2ff80</code></p>
           <p>3. Add Anvil network to MetaMask: RPC <code className="px-1.5 py-0.5 rounded bg-muted text-xs">http://127.0.0.1:8545</code>, Chain ID <code className="px-1.5 py-0.5 rounded bg-muted text-xs">31337</code>, Currency <code className="px-1.5 py-0.5 rounded bg-muted text-xs">ETH</code></p>
-          <p>4. Run <code className="px-1.5 py-0.5 rounded bg-muted text-xs">npm run dev</code> in <code className="px-1.5 py-0.5 rounded bg-muted text-xs">frontend/</code> and open <code className="px-1.5 py-0.5 rounded bg-muted text-xs">http://localhost:3000</code>.</p>
-          <p>5. The deployer account has 10,000 ETH + 1,000,000 MockMODE — ready to register agents and stake.</p>
+          <p>4. Set env for Anvil: <code className="px-1.5 py-0.5 rounded bg-muted text-xs">export NEXT_PUBLIC_CHAIN_ID=31337</code> (or edit <code className="px-1.5 py-0.5 rounded bg-muted text-xs">frontend/.env.local</code>).</p>
+          <p>5. Run <code className="px-1.5 py-0.5 rounded bg-muted text-xs">npm run dev</code> in <code className="px-1.5 py-0.5 rounded bg-muted text-xs">frontend/</code> and open <code className="px-1.5 py-0.5 rounded bg-muted text-xs">http://localhost:3000</code>.</p>
+          <p>6. The deployer account has 10,000 ETH + 1,000,000 MockMODE — ready to register agents and stake.</p>
         </div>
       </section>
     </div>
