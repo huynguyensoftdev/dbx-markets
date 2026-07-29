@@ -4,3 +4,4 @@ Task 2: complete — Deploy.s.sol updated for Mode (TESTNET_PRIVATE_KEY), deploy
 Task 2: complete (commits 547117d..32e9dfc, review clean after fix)
 Task 3: complete (commits 32e9dfc..2c0d7e0, review clean after fix)
 Task 4: complete — ValidatorStaking.sol created with stake/unstake/slash, ValidationRegistry.sol modified with staking check. 84/84 tests pass.
+Task 5-7: complete — DeployFull.s.sol + DeployMainnet.s.sol scripts created. CI workflow + Slither + Echidna configs added. Deployment pending: env vars not set (MODE_TESTNET_RPC_URL, TESTNET_PRIVATE_KEY, MAINNET_PRIVATE_KEY, etc.). Slither/Echidna not installed locally. 84/84 tests pass.

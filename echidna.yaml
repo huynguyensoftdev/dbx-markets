@@ -1,0 +1,6 @@
+testLimit: 100000
+sequenceLength: 100
+coverage: true
+corpusDir: "echidna-corpus"
+allContracts: true
+sender: ["0x1000", "0x2000", "0x3000"]
