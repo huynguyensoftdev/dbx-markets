@@ -1,10 +1,10 @@
 {
   "network": "mode-testnet",
   "chainId": 919,
-  "identityRegistry": "0x...",
-  "reputationRegistry": "0x...",
-  "validationRegistry": "0x...",
-  "deployer": "0x...",
-  "timestamp": "<date>",
-  "txHash": "0x..."
+  "identityRegistry": "0xd71b906a466ec6790231c9dd8acbc6614ab68c94",
+  "reputationRegistry": "0x5e8991a01ceafd5634dce3f40683b5e36fbca020",
+  "validationRegistry": "0x4dc95b7f17f4492794d789aef8c296e20cf75447",
+  "deployer": "0xfe36129D352dae168d1F61D6cCd9EBba11923f4b",
+  "timestamp": "2026-07-29T10:54:00Z",
+  "deploymentTx": "0xbdb8c8cf9551927197d3a62a54b559932f402a1a9764ac5d971dcde5741eee1f"
 }
