@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { Geist, Geist_Mono } from "next/font/google";
+import { Inter } from "next/font/google";
 import { ThemeProvider } from "next-themes";
 import { Providers } from "@/lib/providers";
 import { Navbar } from "@/components/layout/Navbar";
@@ -7,19 +7,14 @@ import { Footer } from "@/components/layout/Footer";
 import "@rainbow-me/rainbowkit/styles.css";
 import "./globals.css";
 
-const geistSans = Geist({
-  variable: "--font-geist-sans",
-  subsets: ["latin"],
-});
-
-const geistMono = Geist_Mono({
-  variable: "--font-geist-mono",
+const inter = Inter({
+  variable: "--font-inter",
   subsets: ["latin"],
 });
 
 export const metadata: Metadata = {
-  title: "Mode AI Agent Hub",
-  description: "Browse, register, and manage ERC-8004 AI agents",
+  title: "DBX Markets — AI Agent Marketplace",
+  description: "Discover, register, and verify AI agents on Mode Network. The first ERC-8004 AI agent marketplace.",
 };
 
 export default function RootLayout({
@@ -28,9 +23,9 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en" suppressHydrationWarning className={`${geistSans.variable} ${geistMono.variable}`}>
+    <html lang="en" suppressHydrationWarning className={inter.variable}>
       <body>
-        <ThemeProvider attribute="class" defaultTheme="system" enableSystem>
+        <ThemeProvider attribute="class" defaultTheme="dark" enableSystem>
           <Providers>
             <div className="flex min-h-screen flex-col">
               <Navbar />
