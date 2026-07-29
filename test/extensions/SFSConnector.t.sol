@@ -64,4 +64,22 @@ contract SFSConnectorTest is Test {
 
         assertEq(connector.getSFSTokenId(agentId), sfsTokenId);
     }
+
+    function test_GetAgentId() public {
+        vm.prank(address(1));
+        uint256 agentId = identity.register("ipfs://test.json");
+        vm.prank(address(1));
+        uint256 sfsTokenId = connector.registerSFS(agentId, address(1));
+        assertEq(connector.getAgentId(sfsTokenId), agentId);
+    }
+
+    function test_RevertWhen_AlreadyRegistered() public {
+        vm.prank(address(1));
+        uint256 agentId = identity.register("ipfs://test.json");
+        vm.prank(address(1));
+        connector.registerSFS(agentId, address(1));
+        vm.prank(address(1));
+        vm.expectRevert(SFSConnector.AlreadyRegistered.selector);
+        connector.registerSFS(agentId, address(1));
+    }
 }
