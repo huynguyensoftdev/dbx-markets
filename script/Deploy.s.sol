@@ -11,20 +11,19 @@ import "../src/ValidationRegistry.sol";
  * @dev Deployment script for ERC-8004 Jan 2026 Spec contracts (v1.2)
  * @notice Deploys all three core registries in the correct order
  * 
- * Usage:
- * forge script script/Deploy.s.sol:Deploy --rpc-url <RPC_URL> --broadcast --verify
+ * Usage (Mode Testnet):
+ *   source .env
+ *   forge script script/Deploy.s.sol:Deploy --rpc-url $MODE_TESTNET_RPC_URL \
+ *     --private-key $TESTNET_PRIVATE_KEY --broadcast --verify -vvvv
  * 
- * v1.2 Spec Changes:
- * - IdentityRegistry: Added unsetAgentWallet()
- * - ReputationRegistry: int128 value + uint8 valueDecimals
- * - ValidationRegistry: responseHash in getValidationStatus()
+ * Requires env: TESTNET_PRIVATE_KEY, MODE_TESTNET_RPC_URL
  * 
  * @author ChaosChain Labs
  */
 contract Deploy is Script {
     
     function run() external {
-        uint256 deployerPrivateKey = vm.envUint("PRIVATE_KEY");
+        uint256 deployerPrivateKey = vm.envUint("TESTNET_PRIVATE_KEY");
         
         vm.startBroadcast(deployerPrivateKey);
         
@@ -66,7 +65,7 @@ contract Deploy is Script {
  */
 contract DeployIdentityOnly is Script {
     function run() external {
-        uint256 deployerPrivateKey = vm.envUint("PRIVATE_KEY");
+        uint256 deployerPrivateKey = vm.envUint("TESTNET_PRIVATE_KEY");
         
         vm.startBroadcast(deployerPrivateKey);
         
@@ -83,7 +82,7 @@ contract DeployIdentityOnly is Script {
  */
 contract DeployReputationOnly is Script {
     function run() external {
-        uint256 deployerPrivateKey = vm.envUint("PRIVATE_KEY");
+        uint256 deployerPrivateKey = vm.envUint("TESTNET_PRIVATE_KEY");
         address identityRegistryAddress = vm.envAddress("IDENTITY_REGISTRY");
         
         vm.startBroadcast(deployerPrivateKey);
@@ -101,7 +100,7 @@ contract DeployReputationOnly is Script {
  */
 contract DeployValidationOnly is Script {
     function run() external {
-        uint256 deployerPrivateKey = vm.envUint("PRIVATE_KEY");
+        uint256 deployerPrivateKey = vm.envUint("TESTNET_PRIVATE_KEY");
         address identityRegistryAddress = vm.envAddress("IDENTITY_REGISTRY");
         
         vm.startBroadcast(deployerPrivateKey);

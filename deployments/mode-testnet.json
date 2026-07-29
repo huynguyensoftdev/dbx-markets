@@ -1,0 +1,10 @@
+{
+  "network": "mode-testnet",
+  "chainId": 919,
+  "identityRegistry": "0x...",
+  "reputationRegistry": "0x...",
+  "validationRegistry": "0x...",
+  "deployer": "0x...",
+  "timestamp": "<date>",
+  "txHash": "0x..."
+}
