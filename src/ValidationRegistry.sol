@@ -4,6 +4,11 @@ pragma solidity 0.8.19;
 import "./IdentityRegistry.sol";
 import "./interfaces/IValidationRegistry.sol";
 
+interface IStakingCheck {
+    function stakedBalance(address validator) external view returns (uint256);
+    function minStake() external view returns (uint256);
+}
+
 /**
  * @title ValidationRegistry
  * @dev ERC-8004 Validation Registry - Reference Implementation (Jan 2026 Update)
@@ -65,6 +70,9 @@ contract ValidationRegistry is IValidationRegistry {
     /// @dev requestHash => exists in arrays
     mapping(bytes32 => bool) private _requestExists;
 
+    /// @dev Optional staking contract for validator staking checks
+    address public stakingContract;
+
     // ============ Constructor ============
     
     /**
@@ -74,6 +82,16 @@ contract ValidationRegistry is IValidationRegistry {
     constructor(address _identityRegistry) {
         require(_identityRegistry != address(0), "Invalid registry address");
         identityRegistry = IdentityRegistry(_identityRegistry);
+    }
+
+    /**
+     * @dev Set the staking contract address (can only be set once)
+     * @param _stakingContract Address of the ValidatorStaking contract
+     */
+    function setStakingContract(address _stakingContract) external {
+        require(stakingContract == address(0), "Already set");
+        require(_stakingContract != address(0), "Invalid address");
+        stakingContract = _stakingContract;
     }
 
     // ============ Core Functions ============
@@ -97,6 +115,15 @@ contract ValidationRegistry is IValidationRegistry {
         require(bytes(requestURI).length > 0, "Empty request URI");
         require(requestHash != bytes32(0), "Request hash required");
         require(identityRegistry.agentExists(agentId), "Agent does not exist");
+        
+        // Check that validator has sufficient stake (if staking is configured)
+        if (stakingContract != address(0)) {
+            require(
+                IStakingCheck(stakingContract).stakedBalance(validatorAddress) >=
+                IStakingCheck(stakingContract).minStake(),
+                "Validator not staked"
+            );
+        }
         
         // Verify caller is owner or approved operator
         address agentOwner = identityRegistry.ownerOf(agentId);

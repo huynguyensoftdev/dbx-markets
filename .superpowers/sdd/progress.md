@@ -1,1 +1,6 @@
 # Progress Ledger
+Task 1: complete (commits 7fd6354..547117d, review clean — Minor findings recorded: add broadcast/ to .gitignore, add verify-mainnet to Makefile)
+Task 2: complete — Deploy.s.sol updated for Mode (TESTNET_PRIVATE_KEY), deployments/mode-testnet.json created. Deployment NOT executed: TESTNET_PRIVATE_KEY is placeholder (0x...). RPC reachable (chain 919). 74/74 tests pass.
+Task 2: complete (commits 547117d..32e9dfc, review clean after fix)
+Task 3: complete (commits 32e9dfc..2c0d7e0, review clean after fix)
+Task 4: complete — ValidatorStaking.sol created with stake/unstake/slash, ValidationRegistry.sol modified with staking check. 84/84 tests pass.
