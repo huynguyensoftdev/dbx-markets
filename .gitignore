@@ -79,8 +79,14 @@ typechain-types/
 # Gas reports
 .gas-snapshot 
 
-# Deployment logs (keep broadcast/ but ignore verbose logs)
+# Deployment logs
 deployment.log
+
+# Foundry broadcast receipts (reproducible)
+broadcast/
+
+# SDD working directory
+.superpowers/
 
 # Documentation
 *.md
