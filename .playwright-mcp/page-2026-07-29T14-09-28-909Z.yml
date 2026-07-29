@@ -1,0 +1,57 @@
+- generic [active] [ref=f10e1]:
+  - generic [ref=f10e6] [cursor=pointer]:
+    - button "Open Next.js Dev Tools" [ref=f10e7]
+    - generic [ref=f10e11]:
+      - button "Open issues overlay" [ref=f10e12]:
+        - generic [ref=f10e13]:
+          - generic [ref=f10e14]: "1"
+          - generic [ref=f10e15]: "2"
+        - generic [ref=f10e16]:
+          - text: Issue
+          - generic [ref=f10e17]: s
+      - button "Collapse issues badge" [ref=f10e18]
+  - generic [ref=f10e22]:
+    - navigation [ref=f10e23]:
+      - generic [ref=f10e24]:
+        - generic [ref=f10e25]:
+          - link "DBX Markets" [ref=f10e26] [cursor=pointer]:
+            - /url: /
+          - generic [ref=f10e27]:
+            - link "Home" [ref=f10e28] [cursor=pointer]:
+              - /url: /
+            - link "Register" [ref=f10e29] [cursor=pointer]:
+              - /url: /register
+            - link "Stake" [ref=f10e30] [cursor=pointer]:
+              - /url: /validators/stake
+            - link "Dashboard" [ref=f10e31] [cursor=pointer]:
+              - /url: /dashboard
+        - generic [ref=f10e32]:
+          - button [ref=f10e33]
+          - button "Connect Wallet" [ref=f10e36] [cursor=pointer]
+    - main [ref=f10e37]:
+      - generic [ref=f10e39]:
+        - heading "Register Agent" [level=1] [ref=f10e40]
+        - generic [ref=f10e42]:
+          - generic [ref=f10e43]: Register Your Agent
+          - generic [ref=f10e45]:
+            - generic [ref=f10e46]:
+              - text: Agent Name
+              - textbox "My AI Agent" [ref=f10e47]
+            - generic [ref=f10e48]:
+              - text: Metadata URI
+              - textbox "ipfs://..." [ref=f10e49]: ipfs://
+            - button "Mint Agent NFT" [ref=f10e50]
+    - contentinfo [ref=f10e51]:
+      - generic [ref=f10e52]:
+        - generic [ref=f10e53]:
+          - paragraph [ref=f10e54]: © 2026 DBX Markets
+          - generic [ref=f10e55]: ·
+          - generic [ref=f10e56]: Built with ERC-8004
+        - generic [ref=f10e57]:
+          - link "GitHub" [ref=f10e58] [cursor=pointer]:
+            - /url: https://github.com/anomalyco/mode
+          - link "Docs" [ref=f10e59] [cursor=pointer]:
+            - /url: https://docs.erc8004.dev
+          - link "Mode Network" [ref=f10e60] [cursor=pointer]:
+            - /url: https://mode.network
+  - alert [ref=f10e61]

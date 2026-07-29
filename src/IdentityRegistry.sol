@@ -51,7 +51,7 @@ contract IdentityRegistry is ERC721URIStorage, ReentrancyGuard, IIdentityRegistr
     bytes32 private constant _SET_AGENT_WALLET_TYPEHASH = 
         keccak256("SetAgentWallet(uint256 agentId,address newWallet,uint256 deadline)");
     
-    bytes32 private immutable _DOMAIN_SEPARATOR;
+    bytes32 private immutable _domainSeparator;
 
     // ============ Constructor ============
     
@@ -63,7 +63,7 @@ contract IdentityRegistry is ERC721URIStorage, ReentrancyGuard, IIdentityRegistr
         _agentIdCounter.increment();
         
         // Initialize EIP-712 domain separator
-        _DOMAIN_SEPARATOR = keccak256(
+        _domainSeparator = keccak256(
             abi.encode(
                 _TYPE_HASH,
                 keccak256(bytes("ERC-8004 IdentityRegistry")),
@@ -197,7 +197,7 @@ contract IdentityRegistry is ERC721URIStorage, ReentrancyGuard, IIdentityRegistr
         bytes32 structHash = keccak256(
             abi.encode(_SET_AGENT_WALLET_TYPEHASH, agentId, newWallet, deadline)
         );
-        bytes32 digest = keccak256(abi.encodePacked("\x19\x01", _DOMAIN_SEPARATOR, structHash));
+        bytes32 digest = keccak256(abi.encodePacked("\x19\x01", _domainSeparator, structHash));
         
         // Verify signature (try EOA first, then ERC-1271)
         (address recoveredSigner, ECDSA.RecoverError error) = ECDSA.tryRecover(digest, signature);

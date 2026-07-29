@@ -1,0 +1,36 @@
+- generic [active] [ref=f6e1]:
+  - generic [ref=f6e3]:
+    - navigation [ref=f6e4]:
+      - generic [ref=f6e5]:
+        - generic [ref=f6e6]:
+          - link "Mode AI Agents" [ref=f6e7] [cursor=pointer]:
+            - /url: /
+          - link "Explore" [ref=f6e8] [cursor=pointer]:
+            - /url: /agents
+          - link "Register" [ref=f6e9] [cursor=pointer]:
+            - /url: /register
+        - generic [ref=f6e10]:
+          - button "🌙" [ref=f6e11]
+          - button "Connect Wallet" [ref=f6e13] [cursor=pointer]
+    - main [ref=f6e14]:
+      - generic [ref=f6e15]:
+        - heading "Register Agent" [level=1] [ref=f6e16]
+        - generic [ref=f6e17]:
+          - generic [ref=f6e18]: Register Your AI Agent
+          - generic [ref=f6e20]:
+            - generic [ref=f6e21]:
+              - text: Agent URI (metadata)
+              - textbox "ipfs://..." [ref=f6e22]: ipfs://
+            - button "Mint Agent NFT" [ref=f6e23]
+    - contentinfo [ref=f6e24]:
+      - generic [ref=f6e25]:
+        - paragraph [ref=f6e26]: © 2026 Mode AI Agent Hub
+        - generic [ref=f6e27]:
+          - link "Home" [ref=f6e28] [cursor=pointer]:
+            - /url: /
+          - link "Explore" [ref=f6e29] [cursor=pointer]:
+            - /url: /agents
+          - link "Register" [ref=f6e30] [cursor=pointer]:
+            - /url: /register
+  - button "Open Next.js Dev Tools" [ref=f6e36] [cursor=pointer]
+  - alert [ref=f6e40]

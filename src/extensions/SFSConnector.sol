@@ -3,8 +3,9 @@ pragma solidity ^0.8.19;
 
 import "../interfaces/ISFS.sol";
 import "../IdentityRegistry.sol";
+import "@openzeppelin/contracts/security/ReentrancyGuard.sol";
 
-contract SFSConnector {
+contract SFSConnector is ReentrancyGuard {
     IdentityRegistry public immutable identityRegistry;
     ISFS public immutable sfs;
 
@@ -21,7 +22,7 @@ contract SFSConnector {
         sfs = ISFS(_sfs);
     }
 
-    function registerSFS(uint256 agentId, address recipient) external returns (uint256) {
+    function registerSFS(uint256 agentId, address recipient) external nonReentrant returns (uint256) {
         if (identityRegistry.ownerOf(agentId) != msg.sender) revert NotAgentOwner();
         if (_agentToSFS[agentId] != 0) revert AlreadyRegistered();
 

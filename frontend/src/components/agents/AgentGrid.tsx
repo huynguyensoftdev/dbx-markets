@@ -2,13 +2,14 @@
 
 import { useTotalAgents } from '@/hooks/useAgent';
 import { AgentCard } from './AgentCard';
+import { HolographicText } from '@/components/ui/holographic-text';
 
 export function AgentGrid() {
   const { data: total } = useTotalAgents();
   const count = total ? Number(total) : 0;
 
   if (count === 0) {
-    return <p className="text-muted-foreground">No agents registered yet.</p>;
+    return <HolographicText as="p" className="text-muted-foreground">No agents registered yet.</HolographicText>;
   }
 
   return (

@@ -1,0 +1,50 @@
+- generic [active] [ref=f8e1]:
+  - generic [ref=f8e6] [cursor=pointer]:
+    - button "Open Next.js Dev Tools" [ref=f8e7]
+    - generic [ref=f8e11]:
+      - button "Open issues overlay" [ref=f8e12]:
+        - generic [ref=f8e13]:
+          - generic [ref=f8e14]: "1"
+          - generic [ref=f8e15]: "2"
+        - generic [ref=f8e16]:
+          - text: Issue
+          - generic [ref=f8e17]: s
+      - button "Collapse issues badge" [ref=f8e18]
+  - generic [ref=f8e22]:
+    - navigation [ref=f8e23]:
+      - generic [ref=f8e24]:
+        - generic [ref=f8e25]:
+          - link "DBX Markets" [ref=f8e26] [cursor=pointer]:
+            - /url: /
+          - generic [ref=f8e27]:
+            - link "Home" [ref=f8e28] [cursor=pointer]:
+              - /url: /
+            - link "Register" [ref=f8e29] [cursor=pointer]:
+              - /url: /register
+            - link "Stake" [ref=f8e30] [cursor=pointer]:
+              - /url: /validators/stake
+            - link "Dashboard" [ref=f8e31] [cursor=pointer]:
+              - /url: /dashboard
+        - generic [ref=f8e32]:
+          - button [ref=f8e33]
+          - button "Connect Wallet" [ref=f8e36] [cursor=pointer]
+    - main [ref=f8e37]:
+      - generic [ref=f8e39]:
+        - heading "Dashboard" [level=1] [ref=f8e40]
+        - generic [ref=f8e41]:
+          - paragraph [ref=f8e42]: Connect wallet to view your dashboard
+          - button "Connect Wallet" [ref=f8e44] [cursor=pointer]
+    - contentinfo [ref=f8e45]:
+      - generic [ref=f8e46]:
+        - generic [ref=f8e47]:
+          - paragraph [ref=f8e48]: © 2026 DBX Markets
+          - generic [ref=f8e49]: ·
+          - generic [ref=f8e50]: Built with ERC-8004
+        - generic [ref=f8e51]:
+          - link "GitHub" [ref=f8e52] [cursor=pointer]:
+            - /url: https://github.com/anomalyco/mode
+          - link "Docs" [ref=f8e53] [cursor=pointer]:
+            - /url: https://docs.erc8004.dev
+          - link "Mode Network" [ref=f8e54] [cursor=pointer]:
+            - /url: https://mode.network
+  - alert [ref=f8e55]

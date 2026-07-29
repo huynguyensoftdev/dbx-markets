@@ -86,12 +86,12 @@ contract ValidationRegistry is IValidationRegistry {
 
     /**
      * @dev Set the staking contract address (can only be set once)
-     * @param _stakingContract Address of the ValidatorStaking contract
+     * @param stakingContract_ Address of the ValidatorStaking contract
      */
-    function setStakingContract(address _stakingContract) external {
+    function setStakingContract(address stakingContract_) external {
         require(stakingContract == address(0), "Already set");
-        require(_stakingContract != address(0), "Invalid address");
-        stakingContract = _stakingContract;
+        require(stakingContract_ != address(0), "Invalid address");
+        stakingContract = stakingContract_;
     }
 
     // ============ Core Functions ============

@@ -4,6 +4,8 @@ import { ThemeProvider } from "next-themes";
 import { Providers } from "@/lib/providers";
 import { Navbar } from "@/components/layout/Navbar";
 import { Footer } from "@/components/layout/Footer";
+import { ParticleField } from "@/components/effects/ParticleField";
+import { PageTransition } from "@/lib/PageTransition";
 import "@rainbow-me/rainbowkit/styles.css";
 import "./globals.css";
 
@@ -26,10 +28,13 @@ export default function RootLayout({
     <html lang="en" suppressHydrationWarning className={inter.variable}>
       <body>
         <ThemeProvider attribute="class" defaultTheme="dark" enableSystem>
+          <ParticleField />
           <Providers>
             <div className="flex min-h-screen flex-col">
               <Navbar />
-              <main className="container mx-auto flex-1 px-4 py-8">{children}</main>
+              <main className="container mx-auto flex-1 px-4 py-8">
+                <PageTransition>{children}</PageTransition>
+              </main>
               <Footer />
             </div>
           </Providers>

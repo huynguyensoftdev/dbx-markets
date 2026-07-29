@@ -34,4 +34,11 @@ export const identityRegistryAbi = [
     outputs: [{ name: "exists", type: "bool", internalType: "bool" }],
     stateMutability: "view",
   },
+  {
+    type: "function",
+    name: "balanceOf",
+    inputs: [{ name: "owner", type: "address", internalType: "address" }],
+    outputs: [{ name: "balance", type: "uint256", internalType: "uint256" }],
+    stateMutability: "view",
+  },
 ] as const;

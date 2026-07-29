@@ -6,11 +6,14 @@ import Link from 'next/link';
 import { useTheme } from 'next-themes';
 import { Button } from '@/components/ui/button';
 import { Menu, X, Sun, Moon } from 'lucide-react';
+import { HolographicText } from '@/components/ui/holographic-text';
 
 const navLinks = [
   { href: '/', label: 'Home' },
   { href: '/register', label: 'Register' },
+  { href: '/validators/stake', label: 'Stake' },
   { href: '/dashboard', label: 'Dashboard' },
+  { href: '/guide', label: 'Guide' },
 ];
 
 export function Navbar() {
@@ -21,8 +24,8 @@ export function Navbar() {
     <nav className="sticky top-0 z-50 border-b border-border bg-background/80 backdrop-blur-lg">
       <div className="container mx-auto flex h-16 items-center justify-between px-4">
         <div className="flex items-center gap-6">
-          <Link href="/" className="text-xl font-bold text-gradient-brand">
-            DBX Markets
+          <Link href="/" className="text-xl font-bold">
+            <HolographicText as="span">DBX Markets</HolographicText>
           </Link>
           <div className="hidden md:flex items-center gap-4">
             {navLinks.map((link) => (

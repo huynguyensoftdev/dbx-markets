@@ -2,11 +2,14 @@
 pragma solidity ^0.8.19;
 
 import "@openzeppelin/contracts/token/ERC20/IERC20.sol";
+import "@openzeppelin/contracts/token/ERC20/utils/SafeERC20.sol";
 import "@openzeppelin/contracts/access/Ownable.sol";
 import "@openzeppelin/contracts/security/ReentrancyGuard.sol";
 import "../ValidationRegistry.sol";
 
 contract ValidatorStaking is Ownable, ReentrancyGuard {
+    using SafeERC20 for IERC20;
+
     ValidationRegistry public immutable validationRegistry;
     IERC20 public immutable modeToken;
     uint256 public minStake;
@@ -37,9 +40,9 @@ contract ValidatorStaking is Ownable, ReentrancyGuard {
         if (amount < minStake && stakedBalance[msg.sender] + amount < minStake) {
             revert BelowMinimumStake();
         }
-        modeToken.transferFrom(msg.sender, address(this), amount);
         stakedBalance[msg.sender] += amount;
         totalStaked += amount;
+        modeToken.safeTransferFrom(msg.sender, address(this), amount);
         emit Staked(msg.sender, amount);
     }
 
@@ -49,7 +52,7 @@ contract ValidatorStaking is Ownable, ReentrancyGuard {
         }
         stakedBalance[msg.sender] -= amount;
         totalStaked -= amount;
-        modeToken.transfer(msg.sender, amount);
+        modeToken.safeTransfer(msg.sender, amount);
         emit Unstaked(msg.sender, amount);
     }
 
@@ -57,7 +60,7 @@ contract ValidatorStaking is Ownable, ReentrancyGuard {
         uint256 amount = (stakedBalance[validator] * percentage) / 100;
         stakedBalance[validator] -= amount;
         totalStaked -= amount;
-        modeToken.transfer(owner(), amount);
+        modeToken.safeTransfer(owner(), amount);
         emit Slashed(validator, percentage, amount);
     }
 }

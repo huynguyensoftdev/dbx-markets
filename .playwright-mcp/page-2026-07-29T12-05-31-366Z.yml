@@ -1,0 +1,35 @@
+- generic [active] [ref=f7e1]:
+  - generic [ref=f7e3]:
+    - navigation [ref=f7e4]:
+      - generic [ref=f7e5]:
+        - generic [ref=f7e6]:
+          - link "Mode AI Agents" [ref=f7e7] [cursor=pointer]:
+            - /url: /
+          - link "Explore" [ref=f7e8] [cursor=pointer]:
+            - /url: /agents
+          - link "Register" [ref=f7e9] [cursor=pointer]:
+            - /url: /register
+        - generic [ref=f7e10]:
+          - button "🌙" [ref=f7e11]
+          - button "Connect Wallet" [ref=f7e41] [cursor=pointer]
+    - main [ref=f7e12]:
+      - generic [ref=f7e15]:
+        - generic [ref=f7e16]: "Agent #1"
+        - generic [ref=f7e18]:
+          - paragraph [ref=f7e19]: "Owner: 0xf39Fd6e51aad88F6F4ce6aB8827279cffFb92266"
+          - paragraph [ref=f7e20]: "URI: ipfs://test-agent.json"
+          - generic [ref=f7e21]:
+            - generic [ref=f7e22]: "Reputation:"
+            - generic [ref=f7e23]: 0/100
+    - contentinfo [ref=f7e24]:
+      - generic [ref=f7e25]:
+        - paragraph [ref=f7e26]: © 2026 Mode AI Agent Hub
+        - generic [ref=f7e27]:
+          - link "Home" [ref=f7e28] [cursor=pointer]:
+            - /url: /
+          - link "Explore" [ref=f7e29] [cursor=pointer]:
+            - /url: /agents
+          - link "Register" [ref=f7e30] [cursor=pointer]:
+            - /url: /register
+  - button "Open Next.js Dev Tools" [ref=f7e36] [cursor=pointer]
+  - alert [ref=f7e42]

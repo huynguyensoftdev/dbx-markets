@@ -1,0 +1,48 @@
+- generic [active] [ref=f3e1]:
+  - generic [ref=f3e6] [cursor=pointer]:
+    - button "Open Next.js Dev Tools" [ref=f3e7]
+    - generic [ref=f3e11]:
+      - button "Open issues overlay" [ref=f3e12]:
+        - generic [ref=f3e13]:
+          - generic [ref=f3e14]: "1"
+          - generic [ref=f3e15]: "2"
+        - generic [ref=f3e16]:
+          - text: Issue
+          - generic [ref=f3e17]: s
+      - button "Collapse issues badge" [ref=f3e18]
+  - generic [ref=f3e22]:
+    - navigation [ref=f3e23]:
+      - generic [ref=f3e24]:
+        - generic [ref=f3e25]:
+          - link "DBX Markets" [ref=f3e26] [cursor=pointer]:
+            - /url: /
+          - generic [ref=f3e27]:
+            - link "Home" [ref=f3e28] [cursor=pointer]:
+              - /url: /
+            - link "Register" [ref=f3e29] [cursor=pointer]:
+              - /url: /register
+            - link "Stake" [ref=f3e30] [cursor=pointer]:
+              - /url: /validators/stake
+            - link "Dashboard" [ref=f3e31] [cursor=pointer]:
+              - /url: /dashboard
+        - generic [ref=f3e32]:
+          - button [ref=f3e33]
+          - button "Connect Wallet" [ref=f3e36] [cursor=pointer]
+    - main [ref=f3e37]:
+      - generic [ref=f3e38]:
+        - heading "Stake MODE" [level=1] [ref=f3e39]
+        - paragraph [ref=f3e45]: Connect wallet to stake
+    - contentinfo [ref=f3e46]:
+      - generic [ref=f3e47]:
+        - generic [ref=f3e48]:
+          - paragraph [ref=f3e49]: © 2026 DBX Markets
+          - generic [ref=f3e50]: ·
+          - generic [ref=f3e51]: Built with ERC-8004
+        - generic [ref=f3e52]:
+          - link "GitHub" [ref=f3e53] [cursor=pointer]:
+            - /url: https://github.com/anomalyco/mode
+          - link "Docs" [ref=f3e54] [cursor=pointer]:
+            - /url: https://docs.erc8004.dev
+          - link "Mode Network" [ref=f3e55] [cursor=pointer]:
+            - /url: https://mode.network
+  - alert [ref=f3e56]

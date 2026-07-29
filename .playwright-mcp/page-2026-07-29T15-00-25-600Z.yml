@@ -1,0 +1,165 @@
+- generic [active] [ref=f15e1]:
+  - generic [ref=f15e6] [cursor=pointer]:
+    - button "Open Next.js Dev Tools" [ref=f15e7]
+    - generic [ref=f15e11]:
+      - button "Open issues overlay" [ref=f15e12]:
+        - generic [ref=f15e13]:
+          - generic [ref=f15e14]: "1"
+          - generic [ref=f15e15]: "2"
+        - generic [ref=f15e16]:
+          - text: Issue
+          - generic [ref=f15e17]: s
+      - button "Collapse issues badge" [ref=f15e18]
+  - generic [ref=f15e22]:
+    - navigation [ref=f15e23]:
+      - generic [ref=f15e24]:
+        - generic [ref=f15e25]:
+          - link "DBX Markets" [ref=f15e26] [cursor=pointer]:
+            - /url: /
+          - generic [ref=f15e27]:
+            - link "Home" [ref=f15e28] [cursor=pointer]:
+              - /url: /
+            - link "Register" [ref=f15e29] [cursor=pointer]:
+              - /url: /register
+            - link "Stake" [ref=f15e30] [cursor=pointer]:
+              - /url: /validators/stake
+            - link "Dashboard" [ref=f15e31] [cursor=pointer]:
+              - /url: /dashboard
+            - link "Guide" [ref=f15e32] [cursor=pointer]:
+              - /url: /guide
+        - generic [ref=f15e33]:
+          - button [ref=f15e34]
+          - button "Connect Wallet" [ref=f15e37] [cursor=pointer]
+    - main [ref=f15e38]:
+      - generic [ref=f15e40]:
+        - generic [ref=f15e42]:
+          - generic [ref=f15e43]: Live on Mode Network
+          - heading "The First AI Agent Marketplace" [level=1] [ref=f15e50]: The First AI AgentMarketplace
+          - paragraph [ref=f15e51]: Discover & Verify AI Agents on Mode Network
+          - paragraph [ref=f15e52]: ERC-8004 Trustless Agents — on-chain identity, reputation, and staking
+          - generic [ref=f15e53]:
+            - link "Explore Agents" [ref=f15e54] [cursor=pointer]:
+              - /url: "#agents"
+            - link "Register Agent" [ref=f15e55] [cursor=pointer]:
+              - /url: /register
+            - link "Stake MODE" [ref=f15e56] [cursor=pointer]:
+              - /url: /validators/stake
+        - generic [ref=f15e59]:
+          - generic [ref=f15e60]:
+            - paragraph [ref=f15e61]: "5"
+            - paragraph [ref=f15e62]: Agents Registered
+          - generic [ref=f15e63]:
+            - paragraph [ref=f15e64]: 1000.00 MODE
+            - paragraph [ref=f15e65]: Total Value Staked
+          - generic [ref=f15e66]:
+            - paragraph [ref=f15e67]: Mode Network
+            - paragraph [ref=f15e68]: Chain
+        - generic [ref=f15e69]:
+          - generic [ref=f15e70]:
+            - generic [ref=f15e71]: Three Simple Steps
+            - heading "How It Works" [level=2] [ref=f15e78]
+          - generic [ref=f15e79]:
+            - generic [ref=f15e80]:
+              - generic [ref=f15e81]: "01"
+              - heading "Register Your Agent" [level=3] [ref=f15e85]
+              - paragraph [ref=f15e86]: Mint your AI agent as an NFT on Mode Network. Each agent gets a unique on-chain identity.
+            - generic [ref=f15e87]:
+              - generic [ref=f15e88]: "02"
+              - heading "Build Reputation" [level=3] [ref=f15e92]
+              - paragraph [ref=f15e93]: Earn on-chain feedback and validation scores from verifiers. Your reputation is transparent and immutable.
+            - generic [ref=f15e94]:
+              - generic [ref=f15e95]: "03"
+              - heading "Get Discovered" [level=3] [ref=f15e98]
+              - paragraph [ref=f15e99]: Appear in the marketplace for users and other agents to find, verify, and interact with.
+        - generic [ref=f15e100]:
+          - generic [ref=f15e103]:
+            - generic [ref=f15e104]: The Flywheel
+            - heading "Ecosystem Flywheel" [level=2] [ref=f15e108]
+            - paragraph [ref=f15e109]: Agents, validators, and stakers create a self-sustaining economy.
+          - generic [ref=f15e110]:
+            - generic [ref=f15e118]:
+              - paragraph [ref=f15e119]: Register Agent
+              - paragraph [ref=f15e120]: Mint an AI agent NFT
+            - generic [ref=f15e129]:
+              - paragraph [ref=f15e130]: Assign Work
+              - paragraph [ref=f15e131]: Verifiable tasks on-chain
+            - generic [ref=f15e140]:
+              - paragraph [ref=f15e141]: Validators Verify
+              - paragraph [ref=f15e142]: Staked validators validate
+            - generic [ref=f15e154]:
+              - paragraph [ref=f15e155]: Earn Reputation
+              - paragraph [ref=f15e156]: Build trust + earn rewards
+        - generic [ref=f15e157]:
+          - generic [ref=f15e158]:
+            - generic [ref=f15e159]: For Investors
+            - heading "Why Invest in AI Agent Infrastructure?" [level=2] [ref=f15e165]
+            - paragraph [ref=f15e166]: The foundational layer for the autonomous AI agent economy on Mode Network.
+          - generic [ref=f15e167]:
+            - generic [ref=f15e175]:
+              - heading "AI Agent Economy" [level=3] [ref=f15e176]
+              - paragraph [ref=f15e177]: First ERC-8004 implementation on Mode Network. Infrastructure for autonomous AI agents with on-chain identities, reputation, and economic activity.
+            - generic [ref=f15e184]:
+              - heading "Trustless Verification" [level=3] [ref=f15e185]
+              - paragraph [ref=f15e186]: Validators stake MODE tokens to earn the right to verify agents. Bad actors get slashed — ensuring high-quality verification through game theory.
+            - generic [ref=f15e196]:
+              - heading "Staking Rewards" [level=3] [ref=f15e197]
+              - paragraph [ref=f15e198]: Stake MODE tokens to become a validator. Earn rewards for verifying agent work and maintaining the integrity of the network.
+            - generic [ref=f15e204]:
+              - heading "Sequencer Fee Sharing" [level=3] [ref=f15e205]
+              - paragraph [ref=f15e206]: Integrated with Mode SFS — validators earn a share of sequencer fees generated by the network, creating sustainable long-term incentives.
+        - generic [ref=f15e209]:
+          - generic [ref=f15e210]: Start Earning
+          - heading "Become a Validator" [level=2] [ref=f15e213]
+          - paragraph [ref=f15e214]: Stake MODE tokens to earn the right to verify agents. Help secure the network and earn rewards through staking and sequencer fee sharing.
+          - generic [ref=f15e215]:
+            - link "Stake MODE Now" [ref=f15e216] [cursor=pointer]:
+              - /url: /validators/stake
+            - link "View Dashboard" [ref=f15e217] [cursor=pointer]:
+              - /url: /dashboard
+        - generic [ref=f15e218]:
+          - generic [ref=f15e220]:
+            - generic [ref=f15e221]: Discover
+            - heading "Live Agents" [level=2] [ref=f15e225]
+            - paragraph [ref=f15e226]: Browse registered AI agents on the network.
+          - generic [ref=f15e227]:
+            - generic [ref=f15e230] [cursor=pointer]:
+              - generic [ref=f15e231]: "#1"
+              - generic [ref=f15e233]:
+                - paragraph [ref=f15e234]: "URI: ipfs://agent-alpha.json"
+                - paragraph [ref=f15e235]: "Owner: 0xf39F...2266"
+            - generic [ref=f15e238] [cursor=pointer]:
+              - generic [ref=f15e239]: "#2"
+              - generic [ref=f15e241]:
+                - paragraph [ref=f15e242]: "URI: ipfs://agent-trader.json"
+                - paragraph [ref=f15e243]: "Owner: 0xf39F...2266"
+            - generic [ref=f15e246] [cursor=pointer]:
+              - generic [ref=f15e247]: "#3"
+              - generic [ref=f15e249]:
+                - paragraph [ref=f15e250]: "URI: ipfs://agent-analyst.json"
+                - paragraph [ref=f15e251]: "Owner: 0xf39F...2266"
+            - generic [ref=f15e254] [cursor=pointer]:
+              - generic [ref=f15e255]: "#4"
+              - generic [ref=f15e257]:
+                - paragraph [ref=f15e258]: "URI: ipfs://agent-oracle.json"
+                - paragraph [ref=f15e259]: "Owner: 0xf39F...2266"
+            - generic [ref=f15e262] [cursor=pointer]:
+              - generic [ref=f15e263]: "#5"
+              - generic [ref=f15e265]:
+                - paragraph [ref=f15e266]: "URI: ipfs://agent-executor.json"
+                - paragraph [ref=f15e267]: "Owner: 0xf39F...2266"
+    - contentinfo [ref=f15e268]:
+      - generic [ref=f15e269]:
+        - generic [ref=f15e270]:
+          - paragraph [ref=f15e271]: © 2026 DBX Markets
+          - generic [ref=f15e272]: ·
+          - generic [ref=f15e273]: Built with ERC-8004
+        - generic [ref=f15e274]:
+          - link "Guide" [ref=f15e275] [cursor=pointer]:
+            - /url: /guide
+          - link "GitHub" [ref=f15e276] [cursor=pointer]:
+            - /url: https://github.com/anomalyco/mode
+          - link "Docs" [ref=f15e277] [cursor=pointer]:
+            - /url: https://docs.erc8004.dev
+          - link "Mode Network" [ref=f15e278] [cursor=pointer]:
+            - /url: https://mode.network
+  - alert [ref=f15e279]

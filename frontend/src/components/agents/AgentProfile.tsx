@@ -3,7 +3,8 @@ import { useAgentURI, useAgentOwner } from '@/hooks/useAgent';
 import { useReadContract } from 'wagmi';
 import { CONTRACTS } from '@/lib/contracts';
 import { ReputationBadge } from './ReputationBadge';
-import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
+import { CardContent, CardHeader, CardTitle } from '@/components/ui/card';
+import { GlowCard } from '@/components/ui/glow-card';
 import { Copy, Check } from 'lucide-react';
 import { useState } from 'react';
 
@@ -41,7 +42,7 @@ export function AgentProfile({ agentId }: AgentProfileProps) {
 
   return (
     <div className="space-y-6">
-      <Card>
+      <GlowCard>
         <CardHeader>
           <CardTitle>Agent #{agentId.toString()}</CardTitle>
         </CardHeader>
@@ -74,7 +75,7 @@ export function AgentProfile({ agentId }: AgentProfileProps) {
             </div>
           )}
         </CardContent>
-      </Card>
+      </GlowCard>
     </div>
   );
 }

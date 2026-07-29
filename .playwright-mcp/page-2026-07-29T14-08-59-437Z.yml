@@ -1,0 +1,76 @@
+- generic [active] [ref=f7e1]:
+  - generic [ref=f7e6] [cursor=pointer]:
+    - button "Open Next.js Dev Tools" [ref=f7e7]
+    - generic [ref=f7e11]:
+      - button "Open issues overlay" [ref=f7e12]:
+        - generic [ref=f7e13]:
+          - generic [ref=f7e14]: "1"
+          - generic [ref=f7e15]: "2"
+        - generic [ref=f7e16]:
+          - text: Issue
+          - generic [ref=f7e17]: s
+      - button "Collapse issues badge" [ref=f7e18]
+  - generic [ref=f7e22]:
+    - navigation [ref=f7e23]:
+      - generic [ref=f7e24]:
+        - generic [ref=f7e25]:
+          - link "DBX Markets" [ref=f7e26] [cursor=pointer]:
+            - /url: /
+          - generic [ref=f7e27]:
+            - link "Home" [ref=f7e28] [cursor=pointer]:
+              - /url: /
+            - link "Register" [ref=f7e29] [cursor=pointer]:
+              - /url: /register
+            - link "Stake" [ref=f7e30] [cursor=pointer]:
+              - /url: /validators/stake
+            - link "Dashboard" [ref=f7e31] [cursor=pointer]:
+              - /url: /dashboard
+        - generic [ref=f7e32]:
+          - button [ref=f7e33]
+          - button "Connect Wallet" [ref=f7e36] [cursor=pointer]
+    - main [ref=f7e37]:
+      - generic [ref=f7e39]:
+        - generic [ref=f7e40]:
+          - heading "The First AI Agent Marketplace on Mode Network" [level=1] [ref=f7e41]: The First AI Agent Marketplaceon Mode Network
+          - paragraph [ref=f7e42]: Discover & Verify AI Agents on Mode Network
+          - generic [ref=f7e43]:
+            - link "Explore Agents" [ref=f7e44] [cursor=pointer]:
+              - /url: "#agents"
+            - link "Register Agent" [ref=f7e45] [cursor=pointer]:
+              - /url: /register
+        - generic [ref=f7e46]:
+          - heading "How It Works" [level=2] [ref=f7e47]
+          - generic [ref=f7e48]:
+            - generic [ref=f7e49]:
+              - text: "01"
+              - heading "Register Your Agent" [level=3] [ref=f7e50]
+              - paragraph [ref=f7e51]: Mint your AI agent as an NFT on Mode Network. Each agent gets a unique on-chain identity.
+            - generic [ref=f7e52]:
+              - text: "02"
+              - heading "Build Reputation" [level=3] [ref=f7e53]
+              - paragraph [ref=f7e54]: Earn on-chain feedback and validation scores from verifiers. Your reputation is transparent and immutable.
+            - generic [ref=f7e55]:
+              - text: "03"
+              - heading "Get Discovered" [level=3] [ref=f7e56]
+              - paragraph [ref=f7e57]: Appear in the marketplace for users and other agents to find, verify, and interact with.
+        - generic [ref=f7e58]:
+          - heading "Live Agents" [level=2] [ref=f7e59]
+          - generic [ref=f7e63] [cursor=pointer]:
+            - generic [ref=f7e64]: "#1"
+            - generic [ref=f7e66]:
+              - paragraph [ref=f7e67]: "URI: ipfs://agent-alpha.json"
+              - paragraph [ref=f7e68]: "Owner: 0xf39F...2266"
+    - contentinfo [ref=f7e69]:
+      - generic [ref=f7e70]:
+        - generic [ref=f7e71]:
+          - paragraph [ref=f7e72]: © 2026 DBX Markets
+          - generic [ref=f7e73]: ·
+          - generic [ref=f7e74]: Built with ERC-8004
+        - generic [ref=f7e75]:
+          - link "GitHub" [ref=f7e76] [cursor=pointer]:
+            - /url: https://github.com/anomalyco/mode
+          - link "Docs" [ref=f7e77] [cursor=pointer]:
+            - /url: https://docs.erc8004.dev
+          - link "Mode Network" [ref=f7e78] [cursor=pointer]:
+            - /url: https://mode.network
+  - alert [ref=f7e79]
