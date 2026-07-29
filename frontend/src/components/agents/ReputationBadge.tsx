@@ -1,8 +1,15 @@
+import { Badge } from '@/components/ui/badge';
+
 interface ReputationBadgeProps {
   score: number;
 }
 
 export function ReputationBadge({ score }: ReputationBadgeProps) {
-  const color = score >= 70 ? 'text-green-600' : score >= 40 ? 'text-yellow-600' : 'text-red-600';
-  return <span className={`font-bold text-lg ${color}`}>{score}/100</span>;
+  const variant = score >= 70 ? 'default' : score >= 40 ? 'secondary' : 'destructive';
+  const label = score >= 70 ? 'High' : score >= 40 ? 'Moderate' : 'Low';
+  return (
+    <Badge variant={variant}>
+      {label} ({score}/100)
+    </Badge>
+  );
 }
